@@ -1,14 +1,26 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        String S = s.replaceAll("[^a-zA-Z0-9]","");
-        int N = S.length();
-        for(int i=0;i<N/2;i++){
-            char chf = Character.toLowerCase(S.charAt(i));
-            char che = Character.toLowerCase(S.charAt(N-1-i));
-            if(chf!=che){
-                return false;     
-           }
-       }
-       return true;
+        int n = s.length();
+        int left = 0;
+        int right = n-1;
+        while(left<right){
+            if(!Character.isLetterOrDigit(s.charAt(left))){
+                left++;
+            }
+            else if(!Character.isLetterOrDigit(s.charAt(right))){
+                right--;
+            }
+            else{
+               char l = Character.toLowerCase(s.charAt(left));
+               char r = Character.toLowerCase(s.charAt(right));
+
+                if(l!=r){
+                    return false;
+                }
+                left++;
+                right--;
+            }
+        }
+        return true;
     }
 }
