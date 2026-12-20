@@ -7,7 +7,7 @@ class Solution {
                 return true;
                 }
             set.add(nums[j]);
-            if(Math.abs(i-j)>=k){
+            if(j-i>=k){
                 set.remove(nums[i]);
                 i++;
             }
