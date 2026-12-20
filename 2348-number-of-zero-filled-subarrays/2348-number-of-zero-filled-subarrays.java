@@ -13,8 +13,8 @@ class Solution {
             }
         }
 
-        total += count * (count + 1) / 2;
+        //total += count * (count + 1) / 2;
 
-        return total;
+        return total+count*(count+1)/2;
     }
 }
