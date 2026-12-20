@@ -6,13 +6,14 @@ class Solution {
             set.add(nums[i]);
         }
         for(int num : set){
+            int count =1;
             if(!set.contains(num-1)){
-                int count =1;
+                //int count =1;
                 while(set.contains(num+1)){
                     count++;
                     num++;
                 }
-                 max = Math.max(max,count);
+                max = Math.max(max,count);
             }
         }
         return max;
