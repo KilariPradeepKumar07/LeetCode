@@ -4,14 +4,14 @@ class Solution {
         int left = 0;
         int max = 0;
         for(int right=0;right<s.length();right++){
-            char ch = s.charAt(right);
-            while(set.contains(ch)){
-                set.remove(s.charAt(left));
+            char chr = s.charAt(right);
+            while(set.contains(chr)){
+                char chl = s.charAt(left);
+                set.remove(chl);
                 left++;
             }
-            set.add(ch);
+            set.add(chr);
             max = Math.max(right-left+1,max);
-            
         }
         return max;
     }
